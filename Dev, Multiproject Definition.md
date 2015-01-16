@@ -14,7 +14,7 @@ echo " Cloning dpf-java-core"
 echo "-------------------"
 git clone https://github.com/dpf-java/dpf-java-core.git
 ```
-By executing the above script you will clone the necessary repository in your desired folder.
+By executing the above script you will clone the necessary repository in your desired folder. Alternatively you can just copy and paste the git clone commands in the command line.
 
 ### Gradle Multiproject Definitions
 
