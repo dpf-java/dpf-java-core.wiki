@@ -31,13 +31,13 @@ project(':json-dp-java') {
     version = 1.0
     
         repositories {
-                mavenCentral()
+            mavenCentral()
         }
 
         dependencies {
-                compile group: 'com.googlecode.json-simple', name: 'json-simple', version: '1.1.1'
-                compile group: 'org.slf4j', name: 'slf4j-log4j12', version: '1.7.9'
-                testCompile group: 'junit', name: 'junit', version: '4.+'
+            compile group: 'com.googlecode.json-simple', name: 'json-simple', version: '1.1.1'
+            compile group: 'org.slf4j', name: 'slf4j-log4j12', version: '1.7.9'
+            testCompile group: 'junit', name: 'junit', version: '4.+'
         }
 }
 
@@ -48,16 +48,16 @@ project(':dpf-java-core') {
     group = 'dpf-java'
     version = 1.0
      
-        repositories {
-                mavenCentral()
-        }
+    repositories {
+        mavenCentral()
+    }
 
-        dependencies {
-                compile project (':json-dp-java')
-                compile group: 'com.googlecode.json-simple', name: 'json-simple', version: '1.1.1'
-                compile group: 'org.slf4j', name: 'slf4j-log4j12', version: '1.7.9'
-                testCompile group: 'junit', name: 'junit', version: '4.+'
-        }
+    dependencies {
+        compile project (':json-dp-java')
+        compile group: 'com.googlecode.json-simple', name: 'json-simple', version: '1.1.1'
+        compile group: 'org.slf4j', name: 'slf4j-log4j12', version: '1.7.9'
+        testCompile group: 'junit', name: 'junit', version: '4.+'
+    }
 }
 
 ```
