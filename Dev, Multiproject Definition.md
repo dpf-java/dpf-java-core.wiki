@@ -2,6 +2,7 @@
 
 When cloning the codebase for the development environment of dpf-java-core it might be helpful to have in the same workspace also the dependency json-dp-java.  
 
+On Unix like systems, you can start by creating a script such as **clone.sh**:
 ```
 #!/bin/sh
 # Cloning json-dp-java
@@ -13,6 +14,7 @@ echo " Cloning dpf-java-core"
 echo "-------------------"
 git clone https://github.com/dpf-java/dpf-java-core.git
 ```
+By executing the above script you will clone the necessary repository in your desired folder.
 
 ### Gradle Multiproject Definitions
 
