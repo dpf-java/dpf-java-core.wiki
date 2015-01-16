@@ -20,7 +20,7 @@ By executing the above script you will clone the necessary repository in your de
 
 The files hierarchy will look like
 ```
-Root
+MyFolder
  |-/json-dp-java 
  |-/dpf-java-core
  |-/settings.gradle
@@ -73,5 +73,10 @@ project(':dpf-java-core') {
 
 ```
 
+### Setting up Eclipse
+Once you performed the above steps you are ready to set up the projects for the Eclipse IDE.
+To do so:
+> MyFolder$ gradle eclipse
 
+Now the projects should be ready and you can, for instance, open Eclipse specifying MyFolder as workspace. Then you can 'import existing projects' and, by selecting once again the MyFolder, Eclipse will detect the two projects that can be imported.
 
