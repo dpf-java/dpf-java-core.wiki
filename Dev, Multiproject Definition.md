@@ -14,8 +14,53 @@ echo "-------------------"
 git clone https://github.com/dpf-java/dpf-java-core.git
 ```
 
-### Eclipse environment
+### Gradle Multiproject Definitions
 
+In the file **settings.gradle**:
+```
+include 'json-dp-java'
+include 'dpf-java-core'
+```
+
+In the file **build.gradle**:
+```
+project(':json-dp-java') {
+    apply plugin: 'java'
+    
+    group = 'json-dp-java'
+    version = 1.0
+    
+        repositories {
+                mavenCentral()
+        }
+
+        dependencies {
+                compile group: 'com.googlecode.json-simple', name: 'json-simple', version: '1.1.1'
+                compile group: 'org.slf4j', name: 'slf4j-log4j12', version: '1.7.9'
+                testCompile group: 'junit', name: 'junit', version: '4.+'
+        }
+}
+
+project(':dpf-java-core') {
+    apply plugin: 'java'
+    apply plugin: 'eclipse'
+    
+    group = 'dpf-java'
+    version = 1.0
+     
+        repositories {
+                mavenCentral()
+        }
+
+        dependencies {
+                compile project (':json-dp-java')
+                compile group: 'com.googlecode.json-simple', name: 'json-simple', version: '1.1.1'
+                compile group: 'org.slf4j', name: 'slf4j-log4j12', version: '1.7.9'
+                testCompile group: 'junit', name: 'junit', version: '4.+'
+        }
+}
+
+```
 
 
 
