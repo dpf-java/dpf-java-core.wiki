@@ -16,6 +16,15 @@ git clone https://github.com/dpf-java/dpf-java-core.git
 
 ### Gradle Multiproject Definitions
 
+The files hierarchy will look like
+```
+Root
+ |-/json-dp-java 
+ |-/dpf-java-core
+ |-/settings.gradle
+ |-/build.gradle
+```
+
 In the file **settings.gradle**:
 ```
 include 'json-dp-java'
